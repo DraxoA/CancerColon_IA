@@ -1,0 +1,169 @@
+{
+  "objetivo": "Identificar errores y comparar probabilidades de los tres checkpoints de VGG19 GAP",
+  "cantidad_validacion": 320,
+  "distribucion_validacion": {
+    "POLY": 160,
+    "NORM": 160
+  },
+  "semillas": {
+    "42": {
+      "errores": 1,
+      "exactitud": 0.996875,
+      "entropia_cruzada_media": 0.00549020746875,
+      "suma_entropia_cruzada": 1.75686639,
+      "id_muestras_erroneas": [
+        "VAL_278_7c0b896791726146"
+      ],
+      "peor_contribucion_ce": [
+        {
+          "id_muestra": "VAL_278_7c0b896791726146",
+          "etiqueta_real": "NORM",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.2267282158,
+          "entropia_cruzada": 1.48400331
+        },
+        {
+          "id_muestra": "VAL_225_badbc89be8af9089",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9696509838,
+          "entropia_cruzada": 0.03081908
+        },
+        {
+          "id_muestra": "VAL_181_d78d6024e5384fe3",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9749455452,
+          "entropia_cruzada": 0.02537366
+        },
+        {
+          "id_muestra": "VAL_059_29eb99fb74073e3f",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9754773974,
+          "entropia_cruzada": 0.02482829
+        },
+        {
+          "id_muestra": "VAL_092_dde9c7d2ab7c08f2",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9795492291,
+          "entropia_cruzada": 0.02066278
+        }
+      ]
+    },
+    "123": {
+      "errores": 1,
+      "exactitud": 0.996875,
+      "entropia_cruzada_media": 0.005206993062500001,
+      "suma_entropia_cruzada": 1.6662377800000003,
+      "id_muestras_erroneas": [
+        "VAL_278_7c0b896791726146"
+      ],
+      "peor_contribucion_ce": [
+        {
+          "id_muestra": "VAL_278_7c0b896791726146",
+          "etiqueta_real": "NORM",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.2579246461,
+          "entropia_cruzada": 1.35508776
+        },
+        {
+          "id_muestra": "VAL_092_dde9c7d2ab7c08f2",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9715027809,
+          "entropia_cruzada": 0.02891115
+        },
+        {
+          "id_muestra": "VAL_240_9a655e3e69a359e3",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9739637971,
+          "entropia_cruzada": 0.02638115
+        },
+        {
+          "id_muestra": "VAL_171_8dbb86bb51d3e26e",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9785862565,
+          "entropia_cruzada": 0.02164634
+        },
+        {
+          "id_muestra": "VAL_181_d78d6024e5384fe3",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9832859635,
+          "entropia_cruzada": 0.01685529
+        }
+      ]
+    },
+    "2026": {
+      "errores": 1,
+      "exactitud": 0.996875,
+      "entropia_cruzada_media": 0.0222310265,
+      "suma_entropia_cruzada": 7.11392848,
+      "id_muestras_erroneas": [
+        "VAL_278_7c0b896791726146"
+      ],
+      "peor_contribucion_ce": [
+        {
+          "id_muestra": "VAL_278_7c0b896791726146",
+          "etiqueta_real": "NORM",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.0017010649,
+          "entropia_cruzada": 6.37650108
+        },
+        {
+          "id_muestra": "VAL_181_d78d6024e5384fe3",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9324588776,
+          "entropia_cruzada": 0.06993023
+        },
+        {
+          "id_muestra": "VAL_195_8f31747457c9eac5",
+          "etiqueta_real": "NORM",
+          "prediccion": "NORM",
+          "prob_clase_real": 0.9551065564,
+          "entropia_cruzada": 0.04593237
+        },
+        {
+          "id_muestra": "VAL_295_5f54de5830fd7df5",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9573482275,
+          "entropia_cruzada": 0.04358808
+        },
+        {
+          "id_muestra": "VAL_250_69ec7dbd2103043e",
+          "etiqueta_real": "POLY",
+          "prediccion": "POLY",
+          "prob_clase_real": 0.9598813057,
+          "entropia_cruzada": 0.04094564
+        }
+      ]
+    }
+  },
+  "cantidad_muestras_distintas_con_error": 1,
+  "indices_con_error_en_las_tres_semillas": [
+    278
+  ],
+  "muestras_con_error": [
+    {
+      "indice_validacion": 278,
+      "id_muestra": "VAL_278_7c0b896791726146",
+      "etiqueta_real": "NORM",
+      "errores_entre_tres_semillas": 3,
+      "ruta_original_verificada": "dataset\\train\\NORM\\train_normal_ (103).jpg",
+      "vista_previa": "resultados\\vgg19_prueba05_analisis_errores\\imagenes_error\\VAL_278_7c0b896791726146.png"
+    }
+  ],
+  "advertencias": [
+    "La identificacion por indice depende de que preparar_datos.py y el conjunto train sean identicos a los usados durante la prueba 04.",
+    "No se analiza CC; no se usan datos de evaluacion final.",
+    "Una ruta original solo se muestra si se verifica por coincidencia numerica. NO_VERIFICADA no implica que el archivo no exista.",
+    "Las vistas previas se reconstruyen de los tensores; comprobar colores con la imagen original antes de interpretarlas.",
+    "Una diferencia de entropia cruzada puede deberse a la confianza de una o pocas muestras; revisar predicciones_validacion.csv."
+  ]
+}

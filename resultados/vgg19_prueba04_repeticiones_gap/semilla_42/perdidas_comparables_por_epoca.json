@@ -1,0 +1,58 @@
+[
+    {
+        "epoca": 1,
+        "train_cross_entropy_inferencia": 0.0031215951312333345,
+        "val_cross_entropy_inferencia": 0.013635617680847645,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 2,
+        "train_cross_entropy_inferencia": 0.001001137075945735,
+        "val_cross_entropy_inferencia": 0.006260079797357321,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 3,
+        "train_cross_entropy_inferencia": 0.0005276494775898755,
+        "val_cross_entropy_inferencia": 0.005490205250680447,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 4,
+        "train_cross_entropy_inferencia": 0.0003242897510062903,
+        "val_cross_entropy_inferencia": 0.00636212807148695,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 5,
+        "train_cross_entropy_inferencia": 0.00025465720682404935,
+        "val_cross_entropy_inferencia": 0.006463237106800079,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 6,
+        "train_cross_entropy_inferencia": 0.00017322450003121048,
+        "val_cross_entropy_inferencia": 0.007049056701362133,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 7,
+        "train_cross_entropy_inferencia": 0.00014359259512275457,
+        "val_cross_entropy_inferencia": 0.007663818541914225,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 8,
+        "train_cross_entropy_inferencia": 0.00011689365055644885,
+        "val_cross_entropy_inferencia": 0.008138203993439674,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    }
+]

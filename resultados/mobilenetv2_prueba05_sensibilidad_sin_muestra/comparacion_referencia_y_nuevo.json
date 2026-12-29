@@ -1,0 +1,31 @@
+{
+  "prueba02": {
+    "modelo": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\mobilenetv2_prueba02_lr00005.keras",
+    "validacion_original_320": {
+      "loss": 0.018062559887766838,
+      "accuracy": 0.9937499761581421,
+      "n": 320
+    },
+    "validacion_filtrada_319": {
+      "loss": 0.007476766128093004,
+      "accuracy": 0.9968652129173279,
+      "n": 319
+    },
+    "prediccion_imagen_excluida": {
+      "prob_POLY": 0.9664567708969116,
+      "prob_NORM": 0.03354319930076599
+    }
+  },
+  "prueba05": {
+    "validacion_original_320": {
+      "loss": 0.021228058263659477,
+      "accuracy": 0.9937499761581421,
+      "n": 320
+    },
+    "validacion_filtrada_319": {
+      "loss": 0.0038175773806869984,
+      "accuracy": 0.9968652129173279,
+      "n": 319
+    }
+  }
+}

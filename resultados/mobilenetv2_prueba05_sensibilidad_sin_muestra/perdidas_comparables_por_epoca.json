@@ -1,0 +1,182 @@
+[
+  {
+    "epoca": 1,
+    "train_loss_inferencia": 0.04833206906914711,
+    "val_original_loss_inferencia": 0.04896683245897293,
+    "val_filtrada_loss_inferencia": 0.04470226913690567,
+    "train_accuracy_inferencia": 0.989062488079071,
+    "val_original_accuracy_inferencia": 0.996874988079071,
+    "val_filtrada_accuracy_inferencia": 1.0
+  },
+  {
+    "epoca": 2,
+    "train_loss_inferencia": 0.01699398085474968,
+    "val_original_loss_inferencia": 0.024120774120092392,
+    "val_filtrada_loss_inferencia": 0.01819964125752449,
+    "train_accuracy_inferencia": 0.999218761920929,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 3,
+    "train_loss_inferencia": 0.010347021743655205,
+    "val_original_loss_inferencia": 0.0208627600222826,
+    "val_filtrada_loss_inferencia": 0.01261953916400671,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 4,
+    "train_loss_inferencia": 0.0073210811242461205,
+    "val_original_loss_inferencia": 0.019882628694176674,
+    "val_filtrada_loss_inferencia": 0.009604393504559994,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.996874988079071,
+    "val_filtrada_accuracy_inferencia": 1.0
+  },
+  {
+    "epoca": 5,
+    "train_loss_inferencia": 0.004151791799813509,
+    "val_original_loss_inferencia": 0.018062559887766838,
+    "val_filtrada_loss_inferencia": 0.007476766128093004,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 6,
+    "train_loss_inferencia": 0.0032456833869218826,
+    "val_original_loss_inferencia": 0.018537813797593117,
+    "val_filtrada_loss_inferencia": 0.006460255477577448,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 7,
+    "train_loss_inferencia": 0.0020623442251235247,
+    "val_original_loss_inferencia": 0.018368396908044815,
+    "val_filtrada_loss_inferencia": 0.007747153751552105,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 8,
+    "train_loss_inferencia": 0.0016212726477533579,
+    "val_original_loss_inferencia": 0.018541770055890083,
+    "val_filtrada_loss_inferencia": 0.006567794363945723,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 9,
+    "train_loss_inferencia": 0.0015559657476842403,
+    "val_original_loss_inferencia": 0.019789747893810272,
+    "val_filtrada_loss_inferencia": 0.005124470219016075,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 10,
+    "train_loss_inferencia": 0.0010631689801812172,
+    "val_original_loss_inferencia": 0.019393743947148323,
+    "val_filtrada_loss_inferencia": 0.0047310711815953255,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 11,
+    "train_loss_inferencia": 0.0008722060592845082,
+    "val_original_loss_inferencia": 0.019262665882706642,
+    "val_filtrada_loss_inferencia": 0.005884554702788591,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 12,
+    "train_loss_inferencia": 0.0007238549878820777,
+    "val_original_loss_inferencia": 0.019737984985113144,
+    "val_filtrada_loss_inferencia": 0.0041787708178162575,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 13,
+    "train_loss_inferencia": 0.000585684203542769,
+    "val_original_loss_inferencia": 0.020164955407381058,
+    "val_filtrada_loss_inferencia": 0.004049818962812424,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 14,
+    "train_loss_inferencia": 0.0004957605269737542,
+    "val_original_loss_inferencia": 0.020227784290909767,
+    "val_filtrada_loss_inferencia": 0.004645240027457476,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 15,
+    "train_loss_inferencia": 0.0004326273628976196,
+    "val_original_loss_inferencia": 0.021228058263659477,
+    "val_filtrada_loss_inferencia": 0.0038175773806869984,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 16,
+    "train_loss_inferencia": 0.00039361813105642796,
+    "val_original_loss_inferencia": 0.021411169320344925,
+    "val_filtrada_loss_inferencia": 0.0049919383600354195,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 17,
+    "train_loss_inferencia": 0.00032372644636780024,
+    "val_original_loss_inferencia": 0.02205323614180088,
+    "val_filtrada_loss_inferencia": 0.0044845230877399445,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 18,
+    "train_loss_inferencia": 0.0002877074875868857,
+    "val_original_loss_inferencia": 0.021344678476452827,
+    "val_filtrada_loss_inferencia": 0.005852783098816872,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 19,
+    "train_loss_inferencia": 0.0002565810573287308,
+    "val_original_loss_inferencia": 0.021858904510736465,
+    "val_filtrada_loss_inferencia": 0.006131995003670454,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  },
+  {
+    "epoca": 20,
+    "train_loss_inferencia": 0.00021683875820599496,
+    "val_original_loss_inferencia": 0.02256282977759838,
+    "val_filtrada_loss_inferencia": 0.00569981848821044,
+    "train_accuracy_inferencia": 1.0,
+    "val_original_accuracy_inferencia": 0.9937499761581421,
+    "val_filtrada_accuracy_inferencia": 0.9968652129173279
+  }
+]

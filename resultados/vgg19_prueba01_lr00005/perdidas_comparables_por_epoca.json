@@ -1,0 +1,44 @@
+[
+    {
+        "epoca": 1,
+        "train_cross_entropy_inferencia": 0.0010958027560263872,
+        "val_cross_entropy_inferencia": 0.010202624835073948,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.996874988079071
+    },
+    {
+        "epoca": 2,
+        "train_cross_entropy_inferencia": 0.00030503649031743407,
+        "val_cross_entropy_inferencia": 0.02239062264561653,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.9937499761581421
+    },
+    {
+        "epoca": 3,
+        "train_cross_entropy_inferencia": 0.00014367142284754664,
+        "val_cross_entropy_inferencia": 0.05733315274119377,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.9937499761581421
+    },
+    {
+        "epoca": 4,
+        "train_cross_entropy_inferencia": 6.95956259733066e-05,
+        "val_cross_entropy_inferencia": 0.12241683155298233,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.9937499761581421
+    },
+    {
+        "epoca": 5,
+        "train_cross_entropy_inferencia": 6.755720096407458e-05,
+        "val_cross_entropy_inferencia": 0.18750551342964172,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.9937499761581421
+    },
+    {
+        "epoca": 6,
+        "train_cross_entropy_inferencia": 4.552297468762845e-05,
+        "val_cross_entropy_inferencia": 0.2334037572145462,
+        "train_accuracy_inferencia": 1.0,
+        "val_accuracy_inferencia": 0.9906250238418579
+    }
+]

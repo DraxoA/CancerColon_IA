@@ -1,0 +1,16 @@
+{
+    "prueba": "VGG19 - Prueba 04 - repeticion GAP",
+    "semilla": 123,
+    "configuracion": "GAP, LR=0.00005, Dropout=0.2, Dense 512/256, primeras 19 capas congeladas",
+    "epocas_ejecutadas": 7,
+    "epoca_mejor_val_loss": 2,
+    "mejor_val_loss_fit": 0.005206990521401167,
+    "cross_entropy_entrenamiento_modo_inferencia": 0.0007615763461217284,
+    "cross_entropy_validacion_modo_inferencia": 0.005206990521401167,
+    "brecha_val_menos_train": 0.0044454141752794385,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.996874988079071,
+    "tiempo_segundos_incluye_evaluaciones_por_epoca": 934.8603491783142,
+    "modelo_guardado": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\vgg19_prueba04_gap_seed123.keras",
+    "nota": "Misma particion train/val para las tres semillas. CC no usado. Evaluaciones extra influyen en el tiempo."
+}

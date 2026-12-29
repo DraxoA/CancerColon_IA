@@ -1,0 +1,11 @@
+{
+  "semilla_split": 42,
+  "n_train": 1280,
+  "n_val_original": 320,
+  "n_val_filtrada": 319,
+  "clase_excluida": "NORM",
+  "archivo_excluido": "C:\\Users\\user\\Documents\\CancerColon_IA\\dataset\\train\\NORM\\train_normal_ (103).jpg",
+  "indice_en_validacion_mobilenet": 278,
+  "sha256_archivo_original": "92e24814b944c2c2a1c210c562871ee84cec22bbb30e27eab5a2688994fb3a0e",
+  "advertencia": "Exclusion posterior al hallazgo de un error; validacion filtrada exploratoria."
+}

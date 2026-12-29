@@ -1,0 +1,57 @@
+{
+    "resultados_por_semilla": [
+        {
+            "prueba": "VGG19 - Prueba 04 - repeticion GAP",
+            "semilla": 42,
+            "configuracion": "GAP, LR=0.00005, Dropout=0.2, Dense 512/256, primeras 19 capas congeladas",
+            "epocas_ejecutadas": 8,
+            "epoca_mejor_val_loss": 3,
+            "mejor_val_loss_fit": 0.005490205250680447,
+            "cross_entropy_entrenamiento_modo_inferencia": 0.0005276494775898755,
+            "cross_entropy_validacion_modo_inferencia": 0.005490205250680447,
+            "brecha_val_menos_train": 0.004962555773090571,
+            "accuracy_entrenamiento_modo_inferencia": 1.0,
+            "accuracy_validacion_modo_inferencia": 0.996874988079071,
+            "tiempo_segundos_incluye_evaluaciones_por_epoca": 924.8950145244598,
+            "modelo_guardado": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\vgg19_prueba04_gap_seed42.keras",
+            "nota": "Misma particion train/val para las tres semillas. CC no usado. Evaluaciones extra influyen en el tiempo."
+        },
+        {
+            "prueba": "VGG19 - Prueba 04 - repeticion GAP",
+            "semilla": 123,
+            "configuracion": "GAP, LR=0.00005, Dropout=0.2, Dense 512/256, primeras 19 capas congeladas",
+            "epocas_ejecutadas": 7,
+            "epoca_mejor_val_loss": 2,
+            "mejor_val_loss_fit": 0.005206990521401167,
+            "cross_entropy_entrenamiento_modo_inferencia": 0.0007615763461217284,
+            "cross_entropy_validacion_modo_inferencia": 0.005206990521401167,
+            "brecha_val_menos_train": 0.0044454141752794385,
+            "accuracy_entrenamiento_modo_inferencia": 1.0,
+            "accuracy_validacion_modo_inferencia": 0.996874988079071,
+            "tiempo_segundos_incluye_evaluaciones_por_epoca": 934.8603491783142,
+            "modelo_guardado": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\vgg19_prueba04_gap_seed123.keras",
+            "nota": "Misma particion train/val para las tres semillas. CC no usado. Evaluaciones extra influyen en el tiempo."
+        },
+        {
+            "prueba": "VGG19 - Prueba 04 - repeticion GAP",
+            "semilla": 2026,
+            "configuracion": "GAP, LR=0.00005, Dropout=0.2, Dense 512/256, primeras 19 capas congeladas",
+            "epocas_ejecutadas": 6,
+            "epoca_mejor_val_loss": 1,
+            "mejor_val_loss_fit": 0.022231023758649826,
+            "cross_entropy_entrenamiento_modo_inferencia": 0.002035222016274929,
+            "cross_entropy_validacion_modo_inferencia": 0.022231023758649826,
+            "brecha_val_menos_train": 0.020195801742374897,
+            "accuracy_entrenamiento_modo_inferencia": 1.0,
+            "accuracy_validacion_modo_inferencia": 0.996874988079071,
+            "tiempo_segundos_incluye_evaluaciones_por_epoca": 641.6431925296783,
+            "modelo_guardado": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\vgg19_prueba04_gap_seed2026.keras",
+            "nota": "Misma particion train/val para las tres semillas. CC no usado. Evaluaciones extra influyen en el tiempo."
+        }
+    ],
+    "promedio_mejor_val_loss": 0.01097607317691048,
+    "desviacion_estandar_poblacional_mejor_val_loss": 0.007959291722834234,
+    "min_mejor_val_loss": 0.005206990521401167,
+    "max_mejor_val_loss": 0.022231023758649826,
+    "nota": "Tres semillas con particion fija: estimacion preliminar, no validacion externa ni independencia por paciente."
+}

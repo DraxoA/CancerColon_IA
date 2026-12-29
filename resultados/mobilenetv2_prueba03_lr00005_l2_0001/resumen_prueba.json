@@ -1,0 +1,19 @@
+{
+    "prueba": "MobileNetV2 - Prueba 03 - LR 0.00005, Dropout 0.2, L2 0.0001",
+    "learning_rate": 5e-05,
+    "dropout": 0.2,
+    "coeficiente_l2": 0.0001,
+    "batch_size": 8,
+    "epocas_ejecutadas": 20,
+    "epoca_mejor_val_loss": 18,
+    "mejor_val_loss_total_fit": 0.058036189526319504,
+    "mejor_val_cross_entropy_fit": 0.018174808472394943,
+    "tiempo_segundos": 319.8,
+    "loss_entrenamiento_modo_inferencia": 0.03691163659095764,
+    "loss_validacion_modo_inferencia": 0.058036189526319504,
+    "cross_entropy_entrenamiento_modo_inferencia": 0.0003029409854207188,
+    "cross_entropy_validacion_modo_inferencia": 0.021427493542432785,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.9937499761581421,
+    "nota": "La pérdida total incluye L2. Para comparar con pruebas 01 y 02 usar cross_entropy sin L2. El tiempo incluye evaluaciones de seguimiento adicionales."
+}

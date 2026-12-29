@@ -1,0 +1,29 @@
+{
+  "tipo": "sensibilidad exploratoria: muestra excluida de validacion despues del split",
+  "semilla": 123,
+  "modelo": "VGG19 GAP LR 0.00005",
+  "muestra_excluida": "VAL_278_7c0b896791726146",
+  "n_train": 1280,
+  "n_val_original": 320,
+  "n_val_secundaria": 319,
+  "mejor_epoca_val_filtrada": 20,
+  "mejor_val_loss_filtrada": 1.0185703104070853e-05,
+  "pesos_guardados": "C:\\Users\\user\\Documents\\CancerColon_IA\\modelos\\vgg19_prueba06_gap_seed123_sin_val278.keras",
+  "mejor_checkpoint_entrenamiento": {
+    "loss": 8.218170478357933e-06,
+    "accuracy": 1.0,
+    "n": 1280
+  },
+  "mejor_checkpoint_validacion_original": {
+    "loss": 0.01516846101731062,
+    "accuracy": 0.996874988079071,
+    "n": 320
+  },
+  "mejor_checkpoint_validacion_sin_muestra": {
+    "loss": 1.0185703104070853e-05,
+    "accuracy": 1.0,
+    "n": 319
+  },
+  "tiempo_segundos_incluye_evaluaciones_por_epoca": 2469.384721517563,
+  "advertencia": "La muestra se eligio por error previo. Validacion filtrada no es una estimacion independiente de generalizacion. Comparar tambien en la validacion ORIGINAL; CC sigue reservado."
+}

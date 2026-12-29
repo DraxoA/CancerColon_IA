@@ -1,0 +1,18 @@
+{
+    "prueba": "VGG19 - Prueba 02 - Learning rate 0.00005",
+    "semilla": 42,
+    "learning_rate": 5e-05,
+    "dropout": 0.2,
+    "base_vgg19_congelada": true,
+    "batch_size": 8,
+    "epocas_maximas": 20,
+    "epocas_ejecutadas": 6,
+    "epoca_mejor_val_loss": 1,
+    "mejor_val_loss_fit": 0.02507067285478115,
+    "tiempo_segundos_incluye_evaluaciones_por_epoca": 560.966616153717,
+    "cross_entropy_entrenamiento_modo_inferencia": 0.0015031255315989256,
+    "cross_entropy_validacion_modo_inferencia": 0.02507067285478115,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.996874988079071,
+    "nota": "Frente a la prueba 01 solo cambia el congelamiento total de la base VGG19. El tiempo incluye evaluaciones extra por epoca. No se ha usado CC."
+}

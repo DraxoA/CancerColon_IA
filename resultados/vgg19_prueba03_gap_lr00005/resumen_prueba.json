@@ -1,0 +1,19 @@
+{
+    "prueba": "VGG19 - Prueba 03 - GAP, learning rate 0.00005",
+    "semilla": 42,
+    "learning_rate": 5e-05,
+    "dropout": 0.2,
+    "batch_size": 8,
+    "epocas_maximas": 20,
+    "epocas_ejecutadas": 8,
+    "epoca_mejor_val_loss": 3,
+    "mejor_val_loss_fit": 0.005490205250680447,
+    "tiempo_segundos_incluye_evaluaciones_por_epoca": 888.2630467414856,
+    "cross_entropy_entrenamiento_modo_inferencia": 0.0005276494775898755,
+    "cross_entropy_validacion_modo_inferencia": 0.005490205250680447,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.996874988079071,
+    "pooling": "GlobalAveragePooling2D",
+    "capas_base_congeladas": 19,
+    "nota": "Respecto a VGG19 prueba 01 solo se reemplazo Flatten por GlobalAveragePooling2D. La medicion por epoca incluye evaluaciones extra. No se ha usado CC."
+}

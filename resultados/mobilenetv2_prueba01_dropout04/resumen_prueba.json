@@ -1,0 +1,14 @@
+{
+    "prueba": "MobileNetV2 - Dropout 0.4",
+    "dropout": 0.4,
+    "learning_rate": 0.0001,
+    "batch_size": 8,
+    "epocas_ejecutadas": 7,
+    "epoca_mejor_val_loss": 2,
+    "mejor_val_loss_fit": 0.01950741373002529,
+    "tiempo_segundos": 59.16,
+    "loss_entrenamiento_modo_inferencia": 0.008255399763584137,
+    "loss_validacion_modo_inferencia": 0.01950741373002529,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.9937499761581421
+}

@@ -1,0 +1,13 @@
+{
+  "nota": "Validacion filtrada de 319 imagenes; muestra excluida tras identificar un error. Analisis de sensibilidad, no validacion externa.",
+  "VGG19": {
+    "mejor_epoca": 20,
+    "perdida_entrenamiento_en_mejor_epoca": 8.218170478357933e-06,
+    "mejor_perdida_validacion": 1.0185703104070853e-05
+  },
+  "MobileNetV2": {
+    "mejor_epoca": 15,
+    "perdida_entrenamiento_en_mejor_epoca": 0.0004326273628976196,
+    "mejor_perdida_validacion": 0.0038175773806869984
+  }
+}

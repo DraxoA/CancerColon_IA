@@ -1,0 +1,38 @@
+{
+  "42": {
+    "validacion_original": {
+      "loss": 0.005490205250680447,
+      "accuracy": 0.996874988079071,
+      "n": 320
+    },
+    "validacion_sin_278": {
+      "loss": 0.0008553676889277995,
+      "accuracy": 1.0,
+      "n": 319
+    }
+  },
+  "123": {
+    "validacion_original": {
+      "loss": 0.005206990521401167,
+      "accuracy": 0.996874988079071,
+      "n": 320
+    },
+    "validacion_sin_278": {
+      "loss": 0.00097538938280195,
+      "accuracy": 1.0,
+      "n": 319
+    }
+  },
+  "2026": {
+    "validacion_original": {
+      "loss": 0.022231023758649826,
+      "accuracy": 0.996874988079071,
+      "n": 320
+    },
+    "validacion_sin_278": {
+      "loss": 0.00231168232858181,
+      "accuracy": 1.0,
+      "n": 319
+    }
+  }
+}

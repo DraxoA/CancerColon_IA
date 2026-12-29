@@ -1,0 +1,18 @@
+{
+    "prueba": "MobileNetV2 - Prueba 04 - Dense 64, LR 0.00005, Dropout 0.2, sin L2",
+    "semilla": 42,
+    "unidades_capa_densa": 64,
+    "learning_rate": 5e-05,
+    "dropout": 0.2,
+    "coeficiente_l2": 0.0,
+    "batch_size": 8,
+    "epocas_ejecutadas": 16,
+    "epoca_mejor_val_loss": 11,
+    "mejor_val_loss_fit": 0.021915175020694733,
+    "tiempo_segundos_incluye_evaluaciones_por_epoca": 221.01,
+    "cross_entropy_entrenamiento_modo_inferencia": 0.0037063700146973133,
+    "cross_entropy_validacion_modo_inferencia": 0.021915175020694733,
+    "accuracy_entrenamiento_modo_inferencia": 1.0,
+    "accuracy_validacion_modo_inferencia": 0.9937499761581421,
+    "nota": "Se cambió únicamente Dense(256) a Dense(64) respecto a la prueba 02. No se usó el conjunto CC."
+}
